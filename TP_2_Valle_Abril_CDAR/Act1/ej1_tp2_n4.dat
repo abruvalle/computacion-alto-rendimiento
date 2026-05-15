@@ -1,0 +1,18 @@
+
+The following have been reloaded with a version change:
+  1) GCC/9.3.0 => GCC/4.9.4
+
+SECUENCIAL:
+- Secuencial:	 0.0142137
+- Secuencial:	 0.0235833
+- Secuencial:	 0.0329456
+
+ÁRBOL:
+- Árbol:	 0.00624441
+- Árbol:	 0.0124813
+- Árbol:	 0.0187198
+
+MPI_Bcast:
+- MPI_Bcast:	 0.00451669
+- MPI_Bcast:	 0.00773742
+- MPI_Bcast:	 0.010962

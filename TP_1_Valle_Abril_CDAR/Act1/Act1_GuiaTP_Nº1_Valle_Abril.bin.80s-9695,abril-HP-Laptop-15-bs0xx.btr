@@ -1,0 +1,6 @@
+
+Act1_GuiaTP_Nº1_Valle_Abril.bin:9695 terminated with signal 11 at PC=55ece784bcf2 SP=7ffddedb5610.  Backtrace:
+./Act1_GuiaTP_Nº1_Valle_Abril.bin(+0x1cf2)[0x55ece784bcf2]
+/lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fa9c6c29d90]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fa9c6c29e40]
+./Act1_GuiaTP_Nº1_Valle_Abril.bin(+0x13a5)[0x55ece784b3a5]

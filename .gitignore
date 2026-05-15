@@ -1,0 +1,24 @@
+# Binarios compilados
+*.bin
+outbin
+
+# Outputs y logs
+*.out
+slurm-*
+*-error.txt
+*-salida.txt
+salida.txt
+
+# Archivos temporales
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos biológicos grandes
+*.fasta

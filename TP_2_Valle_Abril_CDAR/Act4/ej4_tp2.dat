@@ -1,0 +1,67 @@
+
+The following have been reloaded with a version change:
+  1) GCC/9.3.0 => GCC/4.9.4
+
+
+Chunk = 10
+3: comp_time = 0.994133	syncom_time: 0.087947
+4: comp_time = 0.997603	syncom_time: 0.0897782
+2: comp_time = 0.995525	syncom_time: 0.0907046
+1: comp_time = 0.994788	syncom_time: 0.0965836
+0: comp_time = 0.998784	syncom_time: 0.100313
+Cantidad total de números primos: 664581
+
+
+Chunk = 100
+2: comp_time = 0.95948	syncom_time: 0.00191821
+4: comp_time = 0.960006	syncom_time: 0.00197409
+3: comp_time = 0.960424	syncom_time: 0.00192548
+1: comp_time = 0.96142	syncom_time: 0.00206742
+0: comp_time = 0.962633	syncom_time: 0.00910002
+Cantidad total de números primos: 664581
+
+
+Chunk = 1000
+2: comp_time = 0.958216	syncom_time: 0.000260551
+4: comp_time = 0.960043	syncom_time: 0.000268331
+1: comp_time = 0.960599	syncom_time: 0.000272384
+3: comp_time = 0.961933	syncom_time: 0.000267629
+0: comp_time = 0.959579	syncom_time: 0.00349041
+Cantidad total de números primos: 664581
+
+
+Chunk = 10000
+1: comp_time = 0.958456	syncom_time: 3.85526e-05
+2: comp_time = 0.959434	syncom_time: 3.85265e-05
+3: comp_time = 0.961108	syncom_time: 4.04003e-05
+4: comp_time = 0.961823	syncom_time: 3.88692e-05
+0: comp_time = 0.957749	syncom_time: 0.00434601
+Cantidad total de números primos: 664581
+
+
+Chunk = 100000
+1: comp_time = 0.949205	syncom_time: 5.18374e-06
+2: comp_time = 0.960922	syncom_time: 6.23707e-06
+3: comp_time = 0.971708	syncom_time: 5.31552e-06
+0: comp_time = 0.935253	syncom_time: 0.0463493
+Cantidad total de números primos: 664581
+
+
+Chunk = 1000000
+4: comp_time = 0.981651	syncom_time: 5.39841e-06
+1: comp_time = 0.879905	syncom_time: 8.00006e-07
+2: comp_time = 0.980973	syncom_time: 6.91041e-07
+3: comp_time = 1.06589	syncom_time: 8.95001e-07
+0: comp_time = 0.730853	syncom_time: 0.409104
+Cantidad total de números primos: 664581
+
+
+Chunk = 2000000
+4: comp_time = 1.14001	syncom_time: 1.04913e-06
+1: comp_time = 0.826917	syncom_time: 6.17001e-07
+2: comp_time = 1.01295	syncom_time: 7.83242e-07
+3: comp_time = 1.15967	syncom_time: 4.26173e-06
+0: comp_time = 0.523362	syncom_time: 0.756528
+Cantidad total de números primos: 664581
+
+4: comp_time = 1.27993	syncom_time: 6.4075e-07
